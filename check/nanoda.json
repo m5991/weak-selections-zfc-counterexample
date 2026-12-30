@@ -1,0 +1,32 @@
+{
+  "export_file_path": "check/export.ndjson",
+  "use_stdin": false,
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "unpermitted_axiom_hard_error": true,
+  "nat_extension": true,
+  "string_extension": true,
+  "pp_declars": [
+    "IsSelection",
+    "finiteFamily",
+    "WeakSelectionsExtend",
+    "Ultranormal",
+    "CollectionwiseNormal",
+    "TournamentSpace.MarkedGraph",
+    "TournamentSpace.Tour",
+    "TournamentSpace.Rec",
+    "TournamentSpace.Pt",
+    "TournamentSpace.DisjointExpansion",
+    "exists_space",
+    "question_2_of_graph",
+    "question_11_of_graph",
+    "TournamentSpace.extend",
+    "TournamentSpace.not_expansion"
+  ],
+  "pp_output_path": "check/nanoda_statements.txt",
+  "pp_to_stdout": false,
+  "print_success_message": true
+}

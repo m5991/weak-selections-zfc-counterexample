@@ -1,0 +1,12 @@
+Extension of weak selections does not give collectionwise normality: a space in ZFC
+
+This repository contains three definitions (IsSelection, HasSelection, finiteFamily)
+copied unchanged from Formal Conjectures, https://github.com/google-deepmind/formal-conjectures,
+file FormalConjectures/Books/OpenProblemsInTopologyII/Chapter17.lean,
+Copyright 2026 The Formal Conjectures Authors, Apache License, Version 2.0.
+
+The definitions WeaklyOrderable, WeakSelectionsExtend, StronglyZeroDimensional and Ultranormal, the lemmas of
+the namespace BingSelections, and the lemmas exists_selection_two and eq_of_rel of the namespace
+TournamentSpace.Selection are taken from https://github.com/m5991/weak-selections-normal-space,
+https://github.com/m5991/weak-selections-cantor-tree, https://github.com/m5991/weak-selections-closed-discrete-sets
+and https://github.com/m5991/weak-selections-counting-argument, Apache License, Version 2.0.
